@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Teachers' Day</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio autoplay loop>
+        <source src="https://www.bensound.com/bensound-music/bensound-sunny.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div class="container">
+        <h1 class="fade-in">Happy Teachers' Day! 🎉</h1>
+        <p class="quote fade-in delay-1">"A good teacher can inspire hope, ignite the imagination, and instill a love of learning."</p>
+        <h2 class="fade-in delay-2">Thank You, Teachers!</h2>
+        <p class="message fade-in delay-3">
+            Today we celebrate you — the mentors, the guides, the motivators. Your hard work, patience, and dedication
+            shape the future of countless lives. We are forever grateful for your wisdom and kindness.
+        </p>
+
+        <!-- Slideshow -->
+        <div class="slideshow fade-in delay-4">
+            <img src="https://cdn.pixabay.com/photo/2016/03/31/20/11/teacher-1299745_960_720.png" class="slide" alt="Teacher 1">
+            <img src="https://cdn.pixabay.com/photo/2017/08/06/11/36/children-2596095_960_720.jpg" class="slide" alt="Teacher 2">
+            <img src="https://cdn.pixabay.com/photo/2015/09/05/21/51/classroom-925576_960_720.jpg" class="slide" alt="Teacher 3">
+        </div>
+
+        <!-- Custom Message Input -->
+        <div class="greeting-box fade-in delay-5">
+            <input type="text" id="nameInput" placeholder="Enter your name...">
+            <button onclick="showGreeting()">Send Greeting</button>
+            <p id="greetingMessage"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
